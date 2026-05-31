@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37203.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MzansiPayrollSystem", "MzansiPayrollSystem.csproj", "{53EFD8ED-D43D-46A7-A68F-82A7EC2667D0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MzansiPayrollSystem.Tests", "..\MSTest Test Project\MzansiPayrollSystem.Tests.csproj", "{795CEAE2-71CB-40C2-B309-BF3F55889123}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{53EFD8ED-D43D-46A7-A68F-82A7EC2667D0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{53EFD8ED-D43D-46A7-A68F-82A7EC2667D0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{53EFD8ED-D43D-46A7-A68F-82A7EC2667D0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{53EFD8ED-D43D-46A7-A68F-82A7EC2667D0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{795CEAE2-71CB-40C2-B309-BF3F55889123}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{795CEAE2-71CB-40C2-B309-BF3F55889123}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{795CEAE2-71CB-40C2-B309-BF3F55889123}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{795CEAE2-71CB-40C2-B309-BF3F55889123}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6AFBEF16-CB39-408F-9019-26D0CE2AD35A}
+	EndGlobalSection
+EndGlobal
